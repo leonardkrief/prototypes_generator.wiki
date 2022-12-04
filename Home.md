@@ -7,7 +7,7 @@ It is very useful to fastly generate neat include files for big projects
 
 ### WATCH OUT:
 this program supposes that all your functions are written like that:
-`type function(args...)       <br />      
+  `type function(args...)
 {  
 code... 
 }`
