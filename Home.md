@@ -1,5 +1,3 @@
-Welcome to the prototypes_generator wiki!
-
 Run `make` to generate executable.
 
 To use it, run `./prototypes <file1> <file2> <file3> etc...`
