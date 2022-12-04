@@ -7,10 +7,11 @@ It is very useful to fastly generate neat include files for big projects
 
 ### WATCH OUT:
 this program supposes that all your functions are written like that:
-`type function(args...)  
+`type function(args...)   <br />
 {  
-code...  
-}`  
+code...   <br />
+}`       
+
 If your functions have such structure for example, it won't work:
 `type function(args...)
 { some code on this line  
